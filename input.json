@@ -1,0 +1,20 @@
+{
+  "page": {
+    "title": "Client Page",
+    "heading": "Product List"
+  },
+  "user": {
+    "name": "Marcos",
+    "vip": true
+  },
+  "products": [
+    {
+      "name": "Laptop",
+      "price": 900
+    },
+    {
+      "name": "Mouse",
+      "price": 25
+    }
+  ]
+}

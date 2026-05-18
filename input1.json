@@ -1,0 +1,17 @@
+{
+  "user": {
+    "name": "Filipa",
+    "vip": true
+  },
+
+  "orders": [
+    {
+      "name": "Laptop",
+      "price": 900
+    },
+    {
+      "name": "Mouse",
+      "price": 25
+    }
+  ]
+}

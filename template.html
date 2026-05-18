@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{ show page.title }</title>
+</head>
+<body>
+
+<h1>{ show page.heading }</h1>
+
+<p>
+    Welcome, { show user.name }!
+</p>
+
+{ when user.vip == true }
+<section>
+    <h2>VIP Client</h2>
+    <p>You have access to exclusive offers.</p>
+</section>
+{ otherwise }
+<section>
+    <h2>Regular Client</h2>
+    <p>Explore our latest products.</p>
+</section>
+{ end }
+
+<h2>Products</h2>
+
+<ul>
+    { foreach product in products }
+    <li>
+        <strong>{ show product.name }</strong>
+        - { show product.price } euros
+    </li>
+    { end }
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+Welcome { show user.name }
+
+{ save discount = 10 }
+
+{ when user.vip == true }
+VIP Client
+Discount: { show discount }%
+{ otherwise }
+Regular Client
+{ end }
+
+Orders:
+
+{ foreach order in orders }
+- { show order.name }
+  Price: { show order.price } euros
+{ end }
